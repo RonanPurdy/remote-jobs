@@ -6,7 +6,8 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const FILE = new URL("../jobs.json", import.meta.url);
-const MAX_JOBS = 120;
+const MAX_JOBS = 300;
+const PROTECT_DAYS = 7; // jobs added in the last week are never trimmed by the cap
 const MAX_AGE_DAYS = 60;
 const UA = "Mozilla/5.0 (compatible; job-list-refresh/1.0; +https://github.com)";
 
@@ -15,14 +16,17 @@ const daysSince = (d) => (Date.parse(today) - Date.parse(d)) / 864e5;
 
 // ---------- sources ----------
 // Workable accounts that hire South Africa-based remote staff.
-const WORKABLE = ["remote-recruitment", "huzzle", "d2b-1", "virtuhire", "emapply", "hirehawk", "fyxer-7", "pavago", "reworkssolutions", "ista-2", "division50"];
+const WORKABLE = ["remote-recruitment", "huzzle", "d2b-1", "virtuhire", "emapply", "hirehawk", "pavago", "reworkssolutions", "ista-2", "division50"];
 const LEVER = ["assist-world"];
-const TEAMTAILOR_RSS = ["https://remoterecruitment.teamtailor.com/jobs.rss"];
+const TEAMTAILOR_RSS = [];
+// Workable's job search across every company: remote roles in South Africa.
+const WORKABLE_SEARCH = ["assistant", "virtual assistant", "administrator", "admin", "bookkeeper", "payroll", "accounts", "finance", "credit control", "customer support", "customer service", "data entry", "receptionist", "coordinator", "operations", "appointment setter", "sales", "onboarding", "scheduler", "recruitment"];
+const SEARCH_MAX_AGE_DAYS = 30;
 const REMOTIVE_TERMS = ["assistant", "bookkeeper", "payroll", "administrator", "customer support", "sales", "appointment setter", "data entry"];
 
 // ---------- her filters ----------
-const TITLE_IN = /assistant|\bPA\b|\bVA\b|administrat|admin\b|coordinator|office manager|operations|bookkeep|account(s|ing)? (assistant|clerk|administrator|officer|payable|receivable)|finance (assistant|administrator|admin|officer)|ledger|reconcil|credit control|billing|invoic|payroll|appointment|setter|sales|\bSDR\b|\bBDR\b|telesales|lead gen|business development|closer|customer|support (agent|specialist|representative|advisor|executive)|service (agent|representative|desk|advisor)|chat|call cent|contact cent|receptionist|concierge|guest|booking|dispatch|scheduling|data entry|data (capturer|administrator)|onboarding|recruitment (coordinator|administrator|resourcer|assistant)|resourcer|\bHR\b|human resources|social media assistant|marketing assistant|transcri|collections|helpdesk/i;
-const TITLE_OUT = /developer|engineer|designer|\bseo\b|\bppc\b|video|editor|nurse|dental (hygienist|nurse)|clinical|pharma|teacher|tutor|lawyer|attorney|data scientist|\bchief\b|director|head of|\bVP\b|\bcfo\b|\bcto\b|accountant\b(?!.*assistant)|devops|qa tester|architect/i;
+const TITLE_IN = /assistant|\bPA\b|\bVA\b|administrat|admin\b|coordinator|office manager|operations|bookkeep|account(s|ing)? (assistant|clerk|administrator|officer|payable|receivable)|finance (assistant|administrator|admin|officer)|ledger|reconcil|credit control|billing|invoic|payroll|appointment|setter|sales|\bSDR\b|\bBDR\b|telesales|lead gen|business development|closer|customer|support (agent|specialist|representative|advisor|executive)|service (agent|representative|desk|advisor)|chat|call cent|contact cent|receptionist|concierge|guest|booking|dispatch|scheduling|data entry|data (capturer|administrator)|onboarding|recruitment (coordinator|administrator|resourcer|assistant)|resourcer|\bHR\b|human resources|social media assistant|marketing assistant|transcri|collections|helpdesk|client (success|services?|relations|care|experience|onboarding)|customer success|intake|scheduler|retention|debt collect|biller|junior accountant|accounting (specialist|assistant|clerk)|recruiter|talent acquisition (specialist|coordinator)|paralegal|legal (assistant|secretary)|secretary|account manager/i;
+const TITLE_OUT = /developer|engineer|designer|\bseo\b|\bppc\b|video|editor|nurse|dental (hygienist|nurse)|clinical|pharma|teacher|tutor|lawyer|attorney|data scientist|\bchief\b|director|head of|\bVP\b|\bcfo\b|\bcto\b|(?<!junior )accountant\b(?!.*assistant)|medical (assistant|scribe)|devops|qa tester|architect/i;
 const US_HOURS = /\bU\.?S\.?A?\.?\s*(business\s*)?(hours|time|shift|timezone)|\b(EST|EDT|CST|CDT|PST|PDT|MST)\b|eastern (standard )?time|pacific (standard )?time|central (standard )?time|mountain time|graveyard|night shift|hawaii/i;
 const DEGREE_REQ = /bachelor'?s?|degree\s+(is\s+)?(required|essential|mandatory)|(diploma|qualification)\s+or\s+(a\s+)?degree|degree\s+in\s+(accounting|finance|business|commerce|economics|hr|human)|\bB\.?\s?Com\b|university degree/i;
 const PAY_TO_APPLY = /(registration|training|admin|starter|application)\s+fee|pay (a|the) fee|deposit (is )?required/i;
@@ -103,7 +107,9 @@ function evaluate({ title, company, url, text }) {
   if (!SA_ELIGIBLE.test(all) && !GLOBAL_ELIGIBLE.test(all)) return null;
   const explicit = sastWindowOk(all);
   if (explicit === false) return null;
-  if (explicit === null && !OK_HOURS.test(all)) return null; // can't confirm SA-friendly hours
+  // Hours not stated: keep it only if it's clearly an SA-based remote role, tagged "Confirm details".
+  const unknownHours = explicit === null && !OK_HOURS.test(all);
+  if (unknownHours && !SA_ELIGIBLE.test(all)) return null;
   const cat = category(title);
   const hits = TOOLS.filter(([re]) => re.test(all)).map(([, n]) => n);
   let m = CAT_BASE[cat] + Math.min(hits.length, 5) * 4;
@@ -112,6 +118,7 @@ function evaluate({ title, company, url, text }) {
   if (GAPS.test(all)) m -= 15;
   if (cat === "sales" && COLD.test(all)) m -= 6;
   if (/senior|manager/i.test(title)) m -= 6;
+  if (unknownHours) m -= 8;
   m = Math.max(40, Math.min(90, Math.round(m)));
   if (m < 40) return null;
   const why = hits.length ? `${CAT_WHY[cat]} Mentions ${hits.slice(0, 3).join(", ")}.` : CAT_WHY[cat];
@@ -139,7 +146,7 @@ async function get(url, { json = false, timeout = 20000 } = {}) {
   } finally { clearTimeout(t); }
 }
 
-const live = { workable: new Map() }; // account -> Set of live shortcodes (only when the feed loaded)
+const live = { workable: new Map(), search: new Set() }; // account -> Set of live shortcodes (only when the feed loaded)
 
 async function fromWorkable(account) {
   const r = await get(`https://apply.workable.com/api/v1/widget/accounts/${account}?details=true`, { json: true });
@@ -155,6 +162,29 @@ async function fromWorkable(account) {
     const url = j.shortcode ? `https://apply.workable.com/${account}/j/${j.shortcode}/` : j.url;
     return { title: j.title, company: `${company}${/remote recruitment/i.test(company) ? " (UK employer)" : ""}`, url, text: `${text} South Africa` };
   }).filter(Boolean);
+}
+
+async function fromWorkableSearch(term) {
+  const out = [];
+  let token = "";
+  for (let page = 0; page < 4; page++) {
+    const url = `https://jobs.workable.com/api/v1/jobs?query=${encodeURIComponent(term)}&location=South%20Africa&workplace=remote${token ? "&pageToken=" + encodeURIComponent(token) : ""}`;
+    const r = await get(url, { json: true });
+    if (r.status !== 200 || !r.body || !Array.isArray(r.body.jobs)) { console.log(`workable search ${term}: unavailable (${r.status})`); break; }
+    for (const j of r.body.jobs) {
+      if (!j.url) continue;
+      live.search.add(j.url.replace(/\/$/, "").toLowerCase());
+      if (j.state && j.state !== "published") continue;
+      if (j.workplace && j.workplace !== "remote") continue;
+      if (daysSince((j.created || j.updated || today).slice(0, 10)) > SEARCH_MAX_AGE_DAYS) continue;
+      const where = (j.locations || []).join(" ");
+      out.push({ title: strip(j.title), company: j.company?.title || "Company", url: j.url, text: `${strip(j.description)} ${strip(j.requirementsSection)} ${strip(j.benefitsSection)} ${where} remote` });
+    }
+    token = r.body.nextPageToken;
+    if (!token || r.body.jobs.length < 20) break;
+  }
+  console.log(`workable search ${term}: ${out.length} recent`);
+  return out;
 }
 
 async function fromTeamtailor(feed) {
@@ -227,7 +257,13 @@ const CLOSED = /no longer (accepting|available|active|open)|position (has been )
 async function check(job) {
   const wm = job.u.match(/apply\.workable\.com\/([^/]+)\/j\/([A-Z0-9]+)/i);
   if (wm && live.workable.has(wm[1])) return live.workable.get(wm[1]).has(wm[2].toUpperCase()) ? "alive" : "dead";
-  if (/jobs\.workable\.com\/view\//.test(job.u)) return "dead"; // old link style that can't be verified; feeds re-add live ones
+  if (/jobs\.workable\.com\/view\//.test(job.u)) {
+    if (live.search.has(job.u.replace(/\/$/, "").toLowerCase())) return "alive";
+    const r = await get(job.u);
+    if (r.status === 404 || r.status === 410) return "dead";
+    if (r.status === 200 && typeof r.body === "string" && CLOSED.test(r.body.slice(0, 200000))) return "dead";
+    return r.status === 200 ? "alive" : "unknown";
+  }
   let r = await get(job.u);
   if (r.status === 0) r = await get(job.u);
   if (r.status === 404 || r.status === 410) return "dead";
@@ -245,6 +281,7 @@ const sources = await Promise.all([
   ...TEAMTAILOR_RSS.map(fromTeamtailor),
   ...REMOTIVE_TERMS.map(fromRemotive),
   ...LEVER.map(fromLever),
+  ...WORKABLE_SEARCH.map(fromWorkableSearch),
   fromHimalayas(), fromJobicy(), fromRemoteOK(),
 ]);
 
@@ -294,10 +331,14 @@ for (const raw of raws) {
   added.push(job);
 }
 
+// Cap the list, but never drop this week's new jobs to make room for old ones.
 let jobs = [...kept, ...added];
 if (jobs.length > MAX_JOBS) {
-  jobs.sort((a, b) => b.m - a.m || b.added.localeCompare(a.added));
-  jobs = jobs.slice(0, MAX_JOBS);
+  const fresh = jobs.filter((j) => daysSince(j.added) <= PROTECT_DAYS);
+  const older = jobs.filter((j) => daysSince(j.added) > PROTECT_DAYS).sort((a, b) => b.m - a.m || b.added.localeCompare(a.added));
+  const trimmed = older.slice(Math.max(0, MAX_JOBS - fresh.length));
+  trimmed.forEach((j) => removed.push(`${j.t} — ${j.co} (list full, older lower match)`));
+  jobs = [...fresh, ...older.slice(0, Math.max(0, MAX_JOBS - fresh.length))];
 }
 
 // Top picks: the 8 best matches for her background (not sales roles).

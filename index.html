@@ -120,7 +120,7 @@ input[type=text]:focus-visible,textarea:focus-visible{outline:3px solid var(--bl
 <body>
 <main class="wrap">
   <h1>Your remote job list</h1>
-  <p class="lede"><span id="total">52</span> remote jobs open to South Africans: admin, EA, bookkeeping, payroll, customer support, sales and entry-level roles. All run in SA-friendly hours, with no degree needed. Tap Apply, send your CV, then tap <b>Applied</b>. The job moves to your applied list at the bottom, so it won't show up again.</p>
+  <p class="lede"><span id="total">52</span> remote jobs open to South Africans: admin, EA, bookkeeping, payroll, customer support, sales and entry-level roles. No degree needed.<b id="newtoday"></b> Tap Apply, send your CV, then tap <b>Applied</b>. The job moves to your applied list at the bottom, so it won't show up again.</p>
 
   <section class="love" aria-label="A note for you">
     <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 35C8 26 3 19.5 3 13.2 3 8 7 4 12 4c3.3 0 6.3 1.8 8 4.6C21.7 5.8 24.7 4 28 4c5 0 9 4 9 9.2C37 19.5 32 26 20 35z" fill="#e6261f"/><path d="M11 9.5c-2.4.6-4 2.7-4 5.2" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".7"/></svg>
@@ -164,7 +164,7 @@ input[type=text]:focus-visible,textarea:focus-visible{outline:3px solid var(--bl
     <ul class="aplist" id="aplist"></ul>
   </section>
 
-  <p class="foot">List checked <span id="checked">24 November 2026</span>. Closed jobs are removed and new ones added every morning. Some agency ads stay up after the role is filled. If a link says closed, skip it and move on. "Confirm hours" means the ad is live, but check the hours on the listing before applying. SAST times assume UK winter time (09:00 UK = 11:00 SAST).</p>
+  <p class="foot">List checked <span id="checked">24 November 2026</span>. Closed jobs are removed and new ones added every morning. Some agency ads stay up after the role is filled. If a link says closed, skip it and move on. "Confirm details" means the ad doesn't state its hours: check they suit you before applying. SAST times assume UK winter time (09:00 UK = 11:00 SAST).</p>
 </main>
 <dialog class="dlg" id="dlg" aria-labelledby="dt">
   <div class="x"><button class="ghost" id="dclose" type="button">Close</button></div>
@@ -196,7 +196,7 @@ try{done=JSON.parse(localStorage.getItem("jobsDone")||"{}")}catch(e){done={}}
 const save=()=>{try{localStorage.setItem("jobsDone",JSON.stringify(done))}catch(e){}};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
-const FILTERS=[["all","All jobs","var(--ink)"],["top","Top picks","var(--amber)"],["noexp","No experience needed","var(--green)"],["comm","Commission","var(--amber)"],["study","Study-friendly","var(--blue)"],...Object.entries(CATS).filter(([k])=>k!=="entry").map(([k,v])=>[k,v.n,v.c])];
+const FILTERS=[["all","All jobs","var(--ink)"],["new","New this week","var(--green)"],["top","Top picks","var(--amber)"],["noexp","No experience needed","var(--green)"],["comm","Commission","var(--amber)"],["study","Study-friendly","var(--blue)"],...Object.entries(CATS).filter(([k])=>k!=="entry").map(([k,v])=>[k,v.n,v.c])];
 let filter="all";
 const chips=document.getElementById("chips"),list=document.getElementById("list");
 const fmtDay=d=>{try{return new Date(d+"T12:00:00").toLocaleDateString("en-ZA",{day:"numeric",month:"short"})}catch(e){return d}};
@@ -209,14 +209,14 @@ function migrate(){ // older saves stored 1 instead of the job details
 chips.innerHTML=FILTERS.map(([k,n,c])=>`<button class="chip" data-f="${k}" style="--c:${c}" aria-pressed="${k===filter}"><i></i>${esc(n)}</button>`).join("");
 
 function render(){
-  const sorted=jobs.filter(j=>filter==="all"||(filter==="top"?j.top:filter==="noexp"?j.noexp:filter==="comm"?j.comm:filter==="study"?j.study||/0[5-6]:00|Flexible|part/i.test(j.h):j.cat===filter))
+  const sorted=jobs.filter(j=>filter==="all"||(filter==="new"?recent(j):filter==="top"?j.top:filter==="noexp"?j.noexp:filter==="comm"?j.comm:filter==="study"?j.study||/0[5-6]:00|Flexible|part/i.test(j.h):j.cat===filter))
     .filter(j=>!done[j.u])
-    .sort((a,b)=>(b.top||0)-(a.top||0)||b.m-a.m);
+    .sort((a,b)=>(isNew(b)-isNew(a))||(b.top||0)-(a.top||0)||b.m-a.m||(b.added||"").localeCompare(a.added||""));
   document.getElementById("showing").textContent=sorted.length+" showing";
   list.innerHTML=sorted.length?sorted.map(j=>{const c=(CATS[j.cat]||CATS.ops).c,d=!!done[j.u];return `<li class="stop${d?" is-done":""}" style="--c:${c}"><span class="dot"></span>
    <article class="card"><div><p class="t">${esc(j.t)}</p><p class="co">${esc(j.co)}</p></div>
    <div class="match">${j.m}%<small>match</small></div>
-   <div class="meta"><span><b>Hours</b> ${esc(j.h)}</span><span><b>Pay</b> ${esc(j.p)}${/See ad|Set per|Contract|Rand|Rate/.test(j.p)?"":" /mo"}</span></div>
+   <div class="meta"><span><b>Hours</b> ${esc(j.h)}</span><span><b>Pay</b> ${esc(j.p)}${/See ad|Set per|Contract|Rand|Rate|\//.test(j.p)?"":" /mo"}</span></div>
    <p class="why">${esc(j.why)}</p>
    ${j.top||j.study||j.chk||j.noexp||j.comm||isNew(j)?`<div class="tags">${isNew(j)?'<span class="tag new">New</span>':""}${j.top?'<span class="tag top">Top pick</span>':""}${j.noexp?'<span class="tag">No experience needed</span>':""}${j.comm?'<span class="tag">Commission</span>':""}${j.study||/0[5-6]:00|Flexible|part/i.test(j.h)?'<span class="tag">Study-friendly</span>':""}${j.chk?'<span class="tag chk">Confirm details</span>':""}</div>`:""}
    <div class="act"><button class="ghost tailor" data-u="${esc(j.u)}" type="button">Tailor CV</button><a class="btn" href="${esc(j.u)}" target="_blank" rel="noopener">Apply</a><button class="done" data-id="${esc(j.u)}" type="button">Applied</button></div>
@@ -316,9 +316,13 @@ $("dclose").addEventListener("click",()=>{if(ctl)ctl.abort();try{$("dlg").close(
 $("dlg").addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;
   const t=$(b.dataset.copy);try{await navigator.clipboard.writeText(t.value);b.textContent="Copied ✓"}catch(x){t.select();b.textContent="Select + copy"}
   setTimeout(()=>{b.textContent=b.dataset.copy==="ocv"?"Copy CV":"Copy note"},1800);});
-function isNew(j){return j.added&&checked&&(new Date(checked)-new Date(j.added))<=2*864e5&&j.added!=="2026-11-24"}
+const age=j=>j.added&&checked?(new Date(checked)-new Date(j.added))/864e5:99;
+function isNew(j){return age(j)<=2&&j.added!=="2026-11-24"}
+function recent(j){return age(j)<=7&&j.added!=="2026-11-24"}
 fetch("jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{jobs=d.jobs||[];checked=d.checked||"";migrate();
   document.getElementById("total").textContent=jobs.length;
+  const nt=jobs.filter(j=>j.added===checked&&!done[j.u]).length;
+  document.getElementById("newtoday").textContent=nt?` ${nt} new today, shown first.`:"";
   document.getElementById("checked").textContent=checked?new Date(checked+"T12:00:00").toLocaleDateString("en-ZA",{day:"numeric",month:"long",year:"numeric"}):"";
   render();}).catch(()=>{list.innerHTML='<li class="empty">Couldn\'t load the job list. Refresh the page.</li>'});
 }
