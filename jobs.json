@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-01",
+ "checked": "2026-12-02",
  "jobs": [
   {
    "cat": "fin",
@@ -923,18 +923,6 @@
   },
   {
    "cat": "sales",
-   "t": "Sales Development Representative (Quickbooks Experience)",
-   "co": "Huzzle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 52,
-   "study": 1,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions QuickBooks, invoicing.",
-   "u": "https://apply.workable.com/huzzle/j/86A06CEC7B/",
-   "added": "2026-11-24"
-  },
-  {
-   "cat": "sales",
    "t": "E-Commerce Customer Support & Sales Specialist (UK - Remote)",
    "co": "D2B",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -1621,17 +1609,6 @@
    "comm": 1,
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
    "u": "https://apply.workable.com/huzzle/j/3C35A086B2/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "sales",
-   "t": "SaaS Sales Development Representative - Treasury & Corporate Finance",
-   "co": "Huzzle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 42,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/huzzle/j/D2BEB88458/",
    "added": "2026-12-01"
   },
   {
@@ -2505,18 +2482,6 @@
   },
   {
    "cat": "ops",
-   "t": "Real Estate Operations Coordinator",
-   "co": "Pavago",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 74,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Google Workspace, Microsoft 365, diary and inbox work.",
-   "u": "https://apply.workable.com/pavago/j/6BFCCD1F44/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "ops",
    "t": "Recruiter",
    "co": "Pavago",
    "h": "Check ad",
@@ -2804,18 +2769,6 @@
    "chk": 1,
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Google Workspace, Microsoft 365.",
    "u": "https://apply.workable.com/reworkssolutions/j/FFEC1A6FA2/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "pay",
-   "t": "Payroll & Administrative Assistant",
-   "co": "ReWorks Solutions",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 72,
-   "chk": 1,
-   "why": "Payroll role, and you've run payroll for about 15 staff. Mentions payroll, Microsoft 365.",
-   "u": "https://apply.workable.com/reworkssolutions/j/3A15DCCB08/",
    "added": "2026-12-01"
   },
   {
@@ -3387,7 +3340,8 @@
    "m": 72,
    "why": "Bookkeeping and finance admin you already do daily. Mentions Google Workspace, Microsoft 365.",
    "u": "https://himalayas.app/companies/mercor/jobs/finance-specialist-fully-remote-up-to-150-hr-4358828757?utm_source=api",
-   "added": "2026-12-01"
+   "added": "2026-12-01",
+   "fails": 1
   },
   {
    "cat": "sales",
@@ -3399,6 +3353,40 @@
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
    "u": "https://jobicy.com/jobs/158236-business-development-manager-sub-saharan-africa",
    "added": "2026-12-01"
+  },
+  {
+   "cat": "sales",
+   "t": "Senior B2B Business Development Executive (Construction & Renewable Energy)",
+   "co": "D2B",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "R34,000",
+   "m": 40,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/d2b-1/j/3EA4781D07/",
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "cs",
+   "t": "Customer Experience Specialist (Remote) | LATAM",
+   "co": "HireHawk",
+   "h": "European hours",
+   "p": "$1,200-$1,400/mo",
+   "m": 64,
+   "why": "Client-facing support work that uses your client coordination experience. Mentions monday.com, invoicing.",
+   "u": "https://apply.workable.com/hirehawk/j/B6B4E1A44E/",
+   "added": "2026-12-02"
+  },
+  {
+   "cat": "ops",
+   "t": "Real Estate Operations Coordinator",
+   "co": "Pavago",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 74,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Google Workspace, Microsoft 365, diary and inbox work.",
+   "u": "https://apply.workable.com/pavago/j/0D187617A2/",
+   "added": "2026-12-02"
   }
  ]
 }
