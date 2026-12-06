@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05",
+ "checked": "2026-12-06",
  "jobs": [
   {
    "cat": "cs",
@@ -3367,19 +3367,6 @@
    "added": "2026-12-05"
   },
   {
-   "cat": "cs",
-   "t": "(fluent English) Customer Support Consultant, fintech (remotely)",
-   "co": "SupportYourApp",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 52,
-   "study": 1,
-   "chk": 1,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
-   "u": "https://jobs.workable.com/view/7h6msAKDzyusej4AJVktjH/(fluent-english)-customer-support-consultant%2C-fintech-(remotely)-in-cape-town-at-supportyourapp",
-   "added": "2026-12-05"
-  },
-  {
    "cat": "ops",
    "t": "Cancellations & Retentions Agent - (Perm Role)",
    "co": "Webafrica",
@@ -3438,6 +3425,19 @@
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Google Workspace, diary and inbox work.",
    "u": "https://jobs.workable.com/view/cW1J12cCB7Dk74eUPS24Pa/remote-full-cycle-sales-representative-in-johannesburg-at-virtuestaff",
    "added": "2026-12-05"
+  },
+  {
+   "cat": "cs",
+   "t": "(fluent English) Customer Support Consultant, fintech (remotely)",
+   "co": "SupportYourApp",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 52,
+   "study": 1,
+   "chk": 1,
+   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
+   "u": "https://jobs.workable.com/view/a9aBjjKjtEwVCdM2cPxK8Z/(fluent-english)-customer-support-consultant%2C-fintech-(remotely)-in-cape-town-at-supportyourapp",
+   "added": "2026-12-06"
   }
  ]
 }
