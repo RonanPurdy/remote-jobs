@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "jobs": [
   {
    "cat": "cs",
@@ -1473,17 +1473,6 @@
   },
   {
    "cat": "sales",
-   "t": "Sales Development Representative - Financial Services",
-   "co": "division50",
-   "h": "UAE hours (~07:00–15:00 SAST)",
-   "p": "See ad",
-   "m": 40,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
-   "u": "https://apply.workable.com/division50/j/E53C815055/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "sales",
    "t": "Sales Development Representative - UK Cold Calling (Remote)",
    "co": "division50",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -1992,7 +1981,7 @@
   },
   {
    "cat": "sales",
-   "t": "Business Development & Commercial Executive",
+   "t": "Business Development & Commercial Executive - 728",
    "co": "D2B",
    "h": "UK hours (~11:00–19:30 SAST)",
    "p": "See ad",
@@ -3367,18 +3356,6 @@
    "added": "2026-12-05"
   },
   {
-   "cat": "ops",
-   "t": "Cancellations & Retentions Agent - (Perm Role)",
-   "co": "Webafrica",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 58,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
-   "u": "https://jobs.workable.com/view/rUfkkuQhmBxhGQm2Ed1zde/remote-cancellations-%26-retentions-agent---(perm-role)-in-south-africa-at-webafrica",
-   "added": "2026-12-05"
-  },
-  {
    "cat": "sales",
    "t": "B2C Sales Manager- Outbound Call Center (Remote)",
    "co": "Carazo Enterprise SL",
@@ -3427,17 +3404,63 @@
    "added": "2026-12-05"
   },
   {
-   "cat": "cs",
-   "t": "(fluent English) Customer Support Consultant, fintech (remotely)",
-   "co": "SupportYourApp",
+   "cat": "sales",
+   "t": "Appointment Setter",
+   "co": "Huzzle",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 42,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/huzzle/j/C0465E1B7E/",
+   "added": "2026-12-07"
+  },
+  {
+   "cat": "sales",
+   "t": "Business Development Lead - Commercial Prospecting and Lead Generation",
+   "co": "D2B",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "£750–£1,300",
+   "m": 52,
+   "comm": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365, diary and inbox work.",
+   "u": "https://apply.workable.com/d2b-1/j/5551EE7997/",
+   "added": "2026-12-07"
+  },
+  {
+   "cat": "ops",
+   "t": "Nonprofit Executive & Development Assistant",
+   "co": "Assist World",
    "h": "Check ad",
    "p": "See ad",
-   "m": 52,
+   "m": 58,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions QuickBooks.",
+   "u": "https://jobs.lever.co/assist-world/b97a73ee-f310-4ae1-a7e4-26c17f904d22",
+   "added": "2026-12-07"
+  },
+  {
+   "cat": "sales",
+   "t": "Sales Development Representative - Healthcare Clinic Outreach",
+   "co": "CrewBloom",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 40,
    "study": 1,
    "chk": 1,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
-   "u": "https://jobs.workable.com/view/a9aBjjKjtEwVCdM2cPxK8Z/(fluent-english)-customer-support-consultant%2C-fintech-(remotely)-in-cape-town-at-supportyourapp",
-   "added": "2026-12-06"
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://jobs.workable.com/view/7CzswTzSBdPb7srWfpUBZR/remote-sales-development-representative---healthcare-clinic-outreach-in-south-africa-at-crewbloom",
+   "added": "2026-12-07"
+  },
+  {
+   "cat": "cs",
+   "t": "Customer Success Manager, Public Sector EMEA (French Speaking)",
+   "co": "TRM Labs",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 50,
+   "why": "Client-facing support work that uses your client coordination experience.",
+   "u": "https://jobicy.com/jobs/167893-customer-success-manager-public-sector-emea-french-speaking",
+   "added": "2026-12-07"
   }
  ]
 }
