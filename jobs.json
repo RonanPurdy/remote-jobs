@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "jobs": [
   {
    "cat": "cs",
@@ -938,17 +938,6 @@
    "comm": 1,
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
    "u": "https://apply.workable.com/d2b-1/j/62F8169395/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "sales",
-   "t": "Business Development & Research Specialist | UK hours",
-   "co": "VirtuHire",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 44,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
-   "u": "https://apply.workable.com/virtuhire/j/8A90257367/",
    "added": "2026-12-01"
   },
   {
@@ -2203,17 +2192,6 @@
    "added": "2026-11-24"
   },
   {
-   "cat": "fin",
-   "t": "Client Services & Accounts Coordinator | Fixed Term Contract",
-   "co": "VirtuHire",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 80,
-   "why": "Bookkeeping and finance admin you already do daily. Mentions Xero, Microsoft 365, diary and inbox work.",
-   "u": "https://apply.workable.com/virtuhire/j/C2D80C93A3/",
-   "added": "2026-11-24"
-  },
-  {
    "cat": "ops",
    "t": "Email Coordinator",
    "co": "Assist World",
@@ -2671,18 +2649,6 @@
   },
   {
    "cat": "ops",
-   "t": "Part Time Data Administrator",
-   "co": "VirtuHire",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 66,
-   "study": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/virtuhire/j/3E1968D092/",
-   "added": "2026-11-24"
-  },
-  {
-   "cat": "ops",
    "t": "Recruitment Compliance Administrator",
    "co": "VirtuHire",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -2759,18 +2725,6 @@
    "added": "2026-11-24"
   },
   {
-   "cat": "ops",
-   "t": "Recruitment and Compliance Administrator (Part-time) - UK hours",
-   "co": "VirtuHire",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 62,
-   "study": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years.",
-   "u": "https://apply.workable.com/virtuhire/j/F2C5CD5A27/",
-   "added": "2026-11-24"
-  },
-  {
    "cat": "cs",
    "t": "AP - Mortgage Administrator & Client Support | Remote South Africa",
    "co": "D2B",
@@ -2834,17 +2788,6 @@
    "m": 58,
    "why": "Client-facing support work that uses your client coordination experience. Mentions ClickUp, Microsoft 365.",
    "u": "https://apply.workable.com/huzzle/j/8A80395CA0/",
-   "added": "2026-11-24"
-  },
-  {
-   "cat": "sales",
-   "t": "Sales & Business Administrator | UK hours",
-   "co": "VirtuHire",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 56,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365, diary and inbox work, invoicing.",
-   "u": "https://apply.workable.com/virtuhire/j/C4BFABA747/",
    "added": "2026-11-24"
   },
   {
@@ -3165,17 +3108,6 @@
   },
   {
    "cat": "sales",
-   "t": "Recruitment Sales Consultant - Fully Remote, Cape Town - UK hours",
-   "co": "VirtuHire",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 48,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/virtuhire/j/0E0865E064/",
-   "added": "2026-11-24"
-  },
-  {
-   "cat": "sales",
    "t": "Sales Support - Recruitment Industry",
    "co": "VirtuHire",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -3461,6 +3393,41 @@
    "why": "Client-facing support work that uses your client coordination experience.",
    "u": "https://jobicy.com/jobs/167893-customer-success-manager-public-sector-emea-french-speaking",
    "added": "2026-12-07"
+  },
+  {
+   "cat": "sales",
+   "t": "Junior Sales Development Representative - B2B",
+   "co": "Huzzle",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 42,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/huzzle/j/D5AB1CE0E6/",
+   "added": "2026-12-08"
+  },
+  {
+   "cat": "sales",
+   "t": "Remote Sales Development Representative - Financial Services",
+   "co": "Huzzle",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 42,
+   "comm": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/huzzle/j/FBD223ADCC/",
+   "added": "2026-12-08"
+  },
+  {
+   "cat": "ops",
+   "t": "Operations Administrative Coordinator",
+   "co": "Assist World",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 70,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Sage, Microsoft 365, diary and inbox work.",
+   "u": "https://jobs.lever.co/assist-world/d7e5a910-015a-4615-8b2b-b9d0fedce6c8",
+   "added": "2026-12-08"
   }
  ]
 }
