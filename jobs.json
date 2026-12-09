@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "jobs": [
   {
    "cat": "cs",
@@ -66,17 +66,6 @@
    "m": 44,
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
    "u": "https://apply.workable.com/huzzle/j/4727DD385A/",
-   "added": "2026-11-30"
-  },
-  {
-   "cat": "sales",
-   "t": "Sales Development Representative (SDR) - Logistics",
-   "co": "Huzzle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 44,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
-   "u": "https://apply.workable.com/huzzle/j/CD93EB3854/",
    "added": "2026-11-30"
   },
   {
@@ -1486,19 +1475,6 @@
    "added": "2026-12-01"
   },
   {
-   "cat": "fin",
-   "t": "Administrative Assistant | Finance",
-   "co": "Assist World",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 68,
-   "study": 1,
-   "chk": 1,
-   "why": "Bookkeeping and finance admin you already do daily. Mentions QuickBooks, Microsoft 365, invoicing.",
-   "u": "https://jobs.lever.co/assist-world/24c1ca81-fe76-472d-a81e-2a37109f0119",
-   "added": "2026-12-01"
-  },
-  {
    "cat": "ea",
    "t": "Bilingual Virtual Assistant – Medical Practice",
    "co": "Assist World",
@@ -1730,18 +1706,6 @@
    "chk": 1,
    "why": "Payroll role, and you've run payroll for about 15 staff. Mentions payroll.",
    "u": "https://jobs.workable.com/view/ffYhjbm3snvbhRvNoQcyLe/remote-partner-operations-manager---emea-(eor-%2F-global-payroll)-in-south-africa-at-remofirst",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "cs",
-   "t": "Client Services Manager (South Africa)",
-   "co": "Equus Software",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 50,
-   "chk": 1,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions payroll, monday.com.",
-   "u": "https://jobs.workable.com/view/cRUs9FqGY4XAKYua91r5Kw/remote-client-services-manager-(south-africa)-in-south-africa-at-equus-software",
    "added": "2026-12-01"
   },
   {
@@ -2109,19 +2073,6 @@
    "top": 1
   },
   {
-   "cat": "fin",
-   "t": "Bookkeeping Assistant",
-   "co": "ReWorks Solutions",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 84,
-   "comm": 1,
-   "why": "Bookkeeping and finance admin you already do daily. Mentions payroll, monday.com, Microsoft 365.",
-   "u": "https://apply.workable.com/reworkssolutions/j/73709CE044/",
-   "added": "2026-11-24",
-   "top": 1
-  },
-  {
    "cat": "ops",
    "t": "Office Administrator",
    "co": "Remote Recruitment (UK employer)",
@@ -2178,7 +2129,8 @@
    "m": 82,
    "why": "Executive and virtual assistant work: your core experience. Mentions Notion, Google Workspace, Microsoft 365.",
    "u": "https://apply.workable.com/huzzle/j/A1B1C049F6/",
-   "added": "2026-11-24"
+   "added": "2026-11-24",
+   "top": 1
   },
   {
    "cat": "ops",
@@ -2246,17 +2198,6 @@
    "m": 78,
    "why": "Executive and virtual assistant work: your core experience. Mentions Google Workspace, Microsoft 365, invoicing.",
    "u": "https://apply.workable.com/huzzle/j/B5C989DC0D/",
-   "added": "2026-11-24"
-  },
-  {
-   "cat": "ops",
-   "t": "Patient Experience & Operations Coordinator",
-   "co": "Assist World",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 78,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Notion, Google Workspace, Microsoft 365.",
-   "u": "https://jobs.lever.co/assist-world/5742f3c3-1e2d-4496-9504-ca656154c9a8",
    "added": "2026-11-24"
   },
   {
@@ -2961,17 +2902,6 @@
   },
   {
    "cat": "sales",
-   "t": "Sales Support (Interior Design)",
-   "co": "D2B",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 52,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions monday.com, Microsoft 365.",
-   "u": "https://apply.workable.com/d2b-1/j/47F0FBB717/",
-   "added": "2026-11-24"
-  },
-  {
-   "cat": "sales",
    "t": "Delegate Sales Executive",
    "co": "VirtuHire",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -3025,18 +2955,6 @@
    "m": 48,
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions diary and inbox work.",
    "u": "https://apply.workable.com/remote-recruitment/j/2782AD2C63/",
-   "added": "2026-11-24"
-  },
-  {
-   "cat": "sales",
-   "t": "Appointment Setter - Remote",
-   "co": "Huzzle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 48,
-   "comm": 1,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/huzzle/j/9CD014F0EA/",
    "added": "2026-11-24"
   },
   {
@@ -3428,6 +3346,42 @@
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Sage, Microsoft 365, diary and inbox work.",
    "u": "https://jobs.lever.co/assist-world/d7e5a910-015a-4615-8b2b-b9d0fedce6c8",
    "added": "2026-12-08"
+  },
+  {
+   "cat": "ops",
+   "t": "Operations Manager",
+   "co": "Huzzle",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 76,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Notion, Google Workspace, Microsoft 365.",
+   "u": "https://apply.workable.com/huzzle/j/02223004FC/",
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "sales",
+   "t": "Customer Account Manager",
+   "co": "Prime System Solutions",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 40,
+   "chk": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://jobs.workable.com/view/v9J2bEYTk3F8rtGJySbbwQ/remote-customer-account-manager-in-cape-town-city-centre-at-prime-system-solutions",
+   "added": "2026-12-09"
+  },
+  {
+   "cat": "sales",
+   "t": "South Africa B2C Luxury Sales Closer (US & Europe)",
+   "co": "Carazo Enterprise SL",
+   "h": "European hours",
+   "p": "See ad",
+   "m": 44,
+   "noexp": 1,
+   "comm": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
+   "u": "https://jobs.workable.com/view/awCysd71T9yNymbZUi52WU/remote-south-africa-b2c-luxury-sales-closer-(us-%26-europe)-in-south-africa-at-carazo-enterprise-sl",
+   "added": "2026-12-09"
   }
  ]
 }
