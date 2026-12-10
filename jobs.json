@@ -1,17 +1,6 @@
 {
- "checked": "2026-12-09",
+ "checked": "2026-12-10",
  "jobs": [
-  {
-   "cat": "cs",
-   "t": "Sr. Customer Success Manager - EMEA",
-   "co": "Chili Piper",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 54,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
-   "u": "https://jobicy.com/jobs/157224-sr-customer-success-manager-emea",
-   "added": "2026-11-26"
-  },
   {
    "cat": "sales",
    "t": "Sales Operations Specialist",
@@ -851,18 +840,6 @@
   },
   {
    "cat": "sales",
-   "t": "Sales and Appointment Setter - 474",
-   "co": "D2B",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 42,
-   "comm": 1,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/d2b-1/j/6F05EFC3E9/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "sales",
    "t": "Sales Development Representative (B2B / SaaS) - South Africa",
    "co": "D2B",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -1254,18 +1231,6 @@
    "added": "2026-12-01"
   },
   {
-   "cat": "ops",
-   "t": "Recruiting Coordinator",
-   "co": "Pavago",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 54,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years.",
-   "u": "https://apply.workable.com/pavago/j/D1AF850DE7/",
-   "added": "2026-12-01"
-  },
-  {
    "cat": "sales",
    "t": "Sales Manager (Outside Sales | MSP & IT Services)",
    "co": "Pavago",
@@ -1347,18 +1312,6 @@
    "chk": 1,
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
    "u": "https://apply.workable.com/reworkssolutions/j/22E6885CD5/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "ops",
-   "t": "Intake Specialist",
-   "co": "ReWorks Solutions",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 62,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Google Workspace, Microsoft 365.",
-   "u": "https://apply.workable.com/reworkssolutions/j/A59D2023A4/",
    "added": "2026-12-01"
   },
   {
@@ -3382,6 +3335,105 @@
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
    "u": "https://jobs.workable.com/view/awCysd71T9yNymbZUi52WU/remote-south-africa-b2c-luxury-sales-closer-(us-%26-europe)-in-south-africa-at-carazo-enterprise-sl",
    "added": "2026-12-09"
+  },
+  {
+   "cat": "sales",
+   "t": "Senior Business Development Representative - Microsoft Dynamics 365",
+   "co": "Huzzle",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 40,
+   "comm": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
+   "u": "https://apply.workable.com/huzzle/j/F83826E1C5/",
+   "added": "2026-12-10"
+  },
+  {
+   "cat": "sales",
+   "t": "Sales and Appointment Setter (UK client) - 744",
+   "co": "D2B",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 42,
+   "comm": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/d2b-1/j/D137DFD729/",
+   "added": "2026-12-10"
+  },
+  {
+   "cat": "sales",
+   "t": "Client-facing Account Manager / Reviewer (Part-time)",
+   "co": "VirtuHire",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 40,
+   "study": 1,
+   "chk": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions QuickBooks, Microsoft 365.",
+   "u": "https://apply.workable.com/virtuhire/j/5414C69D7D/",
+   "added": "2026-12-10"
+  },
+  {
+   "cat": "ops",
+   "t": "Recruiting Coordinator",
+   "co": "Pavago",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 54,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years.",
+   "u": "https://apply.workable.com/pavago/j/190CC4723F/",
+   "added": "2026-12-10"
+  },
+  {
+   "cat": "ops",
+   "t": "Intake Specialist",
+   "co": "ReWorks Solutions",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 58,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/reworkssolutions/j/992D655759/",
+   "added": "2026-12-10"
+  },
+  {
+   "cat": "cs",
+   "t": "(C1 English) Customer Support Consultant, fintech (remotely)",
+   "co": "SupportYourApp",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 52,
+   "study": 1,
+   "chk": 1,
+   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
+   "u": "https://jobs.workable.com/view/7JiriCjXx6pUCZPXKspb6z/(c1-english)-customer-support-consultant%2C-fintech-(remotely)-in-cape-town-at-supportyourapp",
+   "added": "2026-12-10"
+  },
+  {
+   "cat": "ops",
+   "t": "Legal Intake Specialist - Estate Planning",
+   "co": "VirtueStaff",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 62,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Google Workspace, diary and inbox work.",
+   "u": "https://jobs.workable.com/view/sRPQk6U7uoZhyNpdAQX5s3/remote-legal-intake-specialist---estate-planning-in-johannesburg-at-virtuestaff",
+   "added": "2026-12-10"
+  },
+  {
+   "cat": "sales",
+   "t": "Email Marketing & Lead Generation Specialist (Part-Time)",
+   "co": "CrewBloom",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 44,
+   "study": 1,
+   "chk": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365, diary and inbox work.",
+   "u": "https://jobs.workable.com/view/4eSQDYeBoysAuHX8nXDcnh/remote-email-marketing-%26-lead-generation-specialist-(part-time)-in-south-africa-at-crewbloom",
+   "added": "2026-12-10"
   }
  ]
 }
