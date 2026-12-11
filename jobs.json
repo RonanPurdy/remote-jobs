@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10",
+ "checked": "2026-12-11",
  "jobs": [
   {
    "cat": "sales",
@@ -1342,31 +1342,6 @@
   },
   {
    "cat": "ops",
-   "t": "Medical Scheduler",
-   "co": "ReWorks Solutions",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 64,
-   "chk": 1,
-   "noexp": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/reworkssolutions/j/BA27268DE8/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "ops",
-   "t": "Onboarding Specialist",
-   "co": "ReWorks Solutions",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 58,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/reworkssolutions/j/750C61CA7F/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "ops",
    "t": "Operations Coordinator",
    "co": "ReWorks Solutions",
    "h": "Check ad",
@@ -1940,18 +1915,6 @@
    "chk": 1,
    "why": "Admin and operations coordination you've done remotely for 3+ years.",
    "u": "https://apply.workable.com/reworkssolutions/j/32E8EA146C/",
-   "added": "2026-12-03"
-  },
-  {
-   "cat": "ops",
-   "t": "Operations Manager",
-   "co": "ReWorks Solutions",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 48,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years.",
-   "u": "https://apply.workable.com/reworkssolutions/j/ED6A25CD75/",
    "added": "2026-12-03"
   },
   {
@@ -3093,17 +3056,6 @@
    "added": "2026-12-04"
   },
   {
-   "cat": "cs",
-   "t": "Customer Success Manager, Israel",
-   "co": "TRM Labs",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 50,
-   "why": "Client-facing support work that uses your client coordination experience.",
-   "u": "https://remoteOK.com/remote-jobs/remote-customer-success-manager-israel-trm-labs-1138469",
-   "added": "2026-12-04"
-  },
-  {
    "cat": "sales",
    "t": "Sales Representative",
    "co": "Veta Virtual",
@@ -3168,18 +3120,6 @@
    "comm": 1,
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
    "u": "https://jobs.workable.com/view/upDsd5SSo6WcHhqU8eqThk/b2c-sales-manager--outbound-call-center-(remote)-in-philippolis-at-carazo-enterprise-sl",
-   "added": "2026-12-05"
-  },
-  {
-   "cat": "ops",
-   "t": "Client Operations and Outreach Coordinator",
-   "co": "CrewBloom",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 58,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
-   "u": "https://jobs.workable.com/view/3cxAdtypZJraoFRz6uTfKf/remote-client-operations-and-outreach-coordinator-in-south-africa-at-crewbloom",
    "added": "2026-12-05"
   },
   {
@@ -3411,18 +3351,6 @@
    "added": "2026-12-10"
   },
   {
-   "cat": "ops",
-   "t": "Legal Intake Specialist - Estate Planning",
-   "co": "VirtueStaff",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 62,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Google Workspace, diary and inbox work.",
-   "u": "https://jobs.workable.com/view/sRPQk6U7uoZhyNpdAQX5s3/remote-legal-intake-specialist---estate-planning-in-johannesburg-at-virtuestaff",
-   "added": "2026-12-10"
-  },
-  {
    "cat": "sales",
    "t": "Email Marketing & Lead Generation Specialist (Part-Time)",
    "co": "CrewBloom",
@@ -3434,6 +3362,63 @@
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365, diary and inbox work.",
    "u": "https://jobs.workable.com/view/4eSQDYeBoysAuHX8nXDcnh/remote-email-marketing-%26-lead-generation-specialist-(part-time)-in-south-africa-at-crewbloom",
    "added": "2026-12-10"
+  },
+  {
+   "cat": "sales",
+   "t": "Sales Operations Specialist - Remote",
+   "co": "Huzzle",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 48,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/huzzle/j/8F7FD2C1E9/",
+   "added": "2026-12-11"
+  },
+  {
+   "cat": "sales",
+   "t": "B2B Appointment Setter / Territory Sales Coordinator",
+   "co": "D2B",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "£750–£1,400",
+   "m": 42,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions diary and inbox work.",
+   "u": "https://apply.workable.com/d2b-1/j/58A28AED5A/",
+   "added": "2026-12-11"
+  },
+  {
+   "cat": "sales",
+   "t": "Part Time Outbound Sales & Administrative Coordinator",
+   "co": "CrewBloom",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 42,
+   "study": 1,
+   "chk": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Google Workspace, Microsoft 365, diary and inbox work.",
+   "u": "https://jobs.workable.com/view/xrXUazfSgxU6TiWM5iyvFM/remote-part-time-outbound-sales-%26-administrative-coordinator-in-south-africa-at-crewbloom",
+   "added": "2026-12-11"
+  },
+  {
+   "cat": "ops",
+   "t": "German Language Specialist - Fully Remote | Upto $50/hr",
+   "co": "Mercor",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "$50/hr",
+   "m": 66,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
+   "u": "https://himalayas.app/companies/mercor/jobs/german-language-specialist-fully-remote-upto-50-hr?utm_source=api",
+   "added": "2026-12-11"
+  },
+  {
+   "cat": "cs",
+   "t": "Customer Success Manager, Public Sector (German Speaking)",
+   "co": "TRM Labs",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 50,
+   "why": "Client-facing support work that uses your client coordination experience.",
+   "u": "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking",
+   "added": "2026-12-11"
   }
  ]
 }
