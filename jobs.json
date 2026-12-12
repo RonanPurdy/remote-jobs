@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "jobs": [
   {
    "cat": "sales",
@@ -3407,7 +3407,8 @@
    "m": 66,
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
    "u": "https://himalayas.app/companies/mercor/jobs/german-language-specialist-fully-remote-upto-50-hr?utm_source=api",
-   "added": "2026-12-11"
+   "added": "2026-12-11",
+   "fails": 1
   },
   {
    "cat": "cs",
@@ -3419,6 +3420,41 @@
    "why": "Client-facing support work that uses your client coordination experience.",
    "u": "https://jobicy.com/jobs/168521-customer-success-manager-public-sector-german-speaking",
    "added": "2026-12-11"
+  },
+  {
+   "cat": "cs",
+   "t": "Customer Experience Specialist (Remote) | Philippines | South Africa",
+   "co": "HireHawk",
+   "h": "European hours",
+   "p": "$1,200-$1,400/mo",
+   "m": 64,
+   "why": "Client-facing support work that uses your client coordination experience. Mentions monday.com, invoicing.",
+   "u": "https://apply.workable.com/hirehawk/j/E1FCA97AD1/",
+   "added": "2026-12-12"
+  },
+  {
+   "cat": "ops",
+   "t": "Senior Client Success Manager",
+   "co": "Pressure Washing Marketing Pros",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 52,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions monday.com.",
+   "u": "https://jobs.workable.com/view/1tFRyCTfDEkRiXGq3tfyGy/remote-senior-client-success-manager-in-south-africa-at-pressure-washing-marketing-pros",
+   "added": "2026-12-12"
+  },
+  {
+   "cat": "sales",
+   "t": "Business Development Representative (BDR) - Enterprise Sales",
+   "co": "VirtueStaff",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 40,
+   "chk": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
+   "u": "https://jobs.workable.com/view/knFKKMmBQfzRyNKYpfmhdo/remote-business-development-representative-(bdr)---enterprise-sales-in-johannesburg-at-virtuestaff",
+   "added": "2026-12-12"
   }
  ]
 }
