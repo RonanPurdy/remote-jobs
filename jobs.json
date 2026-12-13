@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12",
+ "checked": "2026-12-13",
  "jobs": [
   {
    "cat": "sales",
@@ -3338,19 +3338,6 @@
    "added": "2026-12-10"
   },
   {
-   "cat": "cs",
-   "t": "(C1 English) Customer Support Consultant, fintech (remotely)",
-   "co": "SupportYourApp",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 52,
-   "study": 1,
-   "chk": 1,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
-   "u": "https://jobs.workable.com/view/7JiriCjXx6pUCZPXKspb6z/(c1-english)-customer-support-consultant%2C-fintech-(remotely)-in-cape-town-at-supportyourapp",
-   "added": "2026-12-10"
-  },
-  {
    "cat": "sales",
    "t": "Email Marketing & Lead Generation Specialist (Part-Time)",
    "co": "CrewBloom",
@@ -3408,7 +3395,7 @@
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
    "u": "https://himalayas.app/companies/mercor/jobs/german-language-specialist-fully-remote-upto-50-hr?utm_source=api",
    "added": "2026-12-11",
-   "fails": 1
+   "fails": 2
   },
   {
    "cat": "cs",
