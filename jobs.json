@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-16",
  "jobs": [
   {
    "cat": "sales",
@@ -1616,18 +1616,6 @@
   },
   {
    "cat": "ops",
-   "t": "Client Relationship & Retention Specialist",
-   "co": "AI Acquisition",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 54,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years.",
-   "u": "https://jobs.workable.com/view/fHJbwqgRYrYT6dMEug39Ew/remote-client-relationship-%26-retention-specialist-in-south-africa-at-ai-acquisition",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "ops",
    "t": "Manager, Client Experience - Health & Wellness",
    "co": "Boldr",
    "h": "Check ad",
@@ -1648,17 +1636,6 @@
    "chk": 1,
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365, diary and inbox work.",
    "u": "https://jobs.workable.com/view/9KGQDBKpc8tkQxzqqhHnf6/remote-vcio-operations-coordinator-in-south-africa-at-gxa",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "ops",
-   "t": "Senior Operations Specialist (Remote - Global) - Client Opportunity",
-   "co": "Pickle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 56,
-   "why": "Admin and operations coordination you've done remotely for 3+ years.",
-   "u": "https://jobs.workable.com/view/tobVBS356NQjnQEScM4qoB/senior-operations-specialist-(remote---global)---client-opportunity-in-johannesburg-at-pickle",
    "added": "2026-12-01"
   },
   {
@@ -1757,17 +1734,6 @@
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
    "u": "https://jobicy.com/jobs/158236-business-development-manager-sub-saharan-africa",
    "added": "2026-12-01"
-  },
-  {
-   "cat": "sales",
-   "t": "B2B Business Development Executive (Construction & Renewable Energy)",
-   "co": "D2B",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "R34,000",
-   "m": 48,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/d2b-1/j/3EA4781D07/",
-   "added": "2026-12-02"
   },
   {
    "cat": "cs",
@@ -2079,18 +2045,6 @@
    "m": 78,
    "why": "Executive and virtual assistant work: your core experience. Mentions Google Workspace, Microsoft 365, diary and inbox work.",
    "u": "https://apply.workable.com/huzzle/j/AB53F981A4/",
-   "added": "2026-11-24"
-  },
-  {
-   "cat": "fin",
-   "t": "Bookkeeper - Xero Specialist",
-   "co": "Huzzle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 76,
-   "study": 1,
-   "why": "Bookkeeping and finance admin you already do daily. Mentions Xero, reconciliations, invoicing.",
-   "u": "https://apply.workable.com/huzzle/j/E68F095D3D/",
    "added": "2026-11-24"
   },
   {
@@ -3398,16 +3352,28 @@
    "added": "2026-12-14"
   },
   {
-   "cat": "cs",
-   "t": "(Fluent English) Customer Support Consultant (remotely)",
-   "co": "SupportYourApp",
+   "cat": "sales",
+   "t": "Client Onboarding Concierge/SDR",
+   "co": "AI Acquisition",
    "h": "Check ad",
    "p": "See ad",
-   "m": 52,
+   "m": 40,
    "chk": 1,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
-   "u": "https://jobs.workable.com/view/wsHrzoswNCsXniSybNxo5L/(fluent-english)-customer-support-consultant-(remotely)-in-cape-town-at-supportyourapp",
-   "added": "2026-12-14"
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
+   "u": "https://jobs.workable.com/view/fMAopEzbqRDd9Cxv7BRdkr/remote-client-onboarding-concierge%2Fsdr-in-south-africa-at-ai-acquisition",
+   "added": "2026-12-16"
+  },
+  {
+   "cat": "ops",
+   "t": "Client Relationship & Retention Specialist",
+   "co": "AI Acquisition",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 54,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years.",
+   "u": "https://jobs.workable.com/view/cFxKgSnfMfoz5TWGZgpyXR/remote-client-relationship-%26-retention-specialist-in-south-africa-at-ai-acquisition",
+   "added": "2026-12-16"
   }
  ]
 }
