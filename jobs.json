@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16",
+ "checked": "2026-12-17",
  "jobs": [
   {
    "cat": "sales",
@@ -560,17 +560,6 @@
    "m": 40,
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
    "u": "https://apply.workable.com/huzzle/j/90DFC59375/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "sales",
-   "t": "Senior Sales Development Representative",
-   "co": "Huzzle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 40,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/huzzle/j/A1D960C1DA/",
    "added": "2026-12-01"
   },
   {
@@ -2940,18 +2929,6 @@
   },
   {
    "cat": "sales",
-   "t": "Full Cycle Sales Representative",
-   "co": "VirtueStaff",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 40,
-   "chk": 1,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Google Workspace, diary and inbox work.",
-   "u": "https://jobs.workable.com/view/cW1J12cCB7Dk74eUPS24Pa/remote-full-cycle-sales-representative-in-johannesburg-at-virtuestaff",
-   "added": "2026-12-05"
-  },
-  {
-   "cat": "sales",
    "t": "Appointment Setter",
    "co": "Huzzle",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -3348,6 +3325,41 @@
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365, diary and inbox work.",
    "u": "https://apply.workable.com/d2b-1/j/824FA5C2AC/",
    "added": "2026-12-16"
+  },
+  {
+   "cat": "sales",
+   "t": "Senior Sales Development Representative",
+   "co": "Huzzle",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 40,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/huzzle/j/0AA26C448A/",
+   "added": "2026-12-17"
+  },
+  {
+   "cat": "ops",
+   "t": "Cancellations & Retentions Agent - (Perm Role)",
+   "co": "Webafrica",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 58,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
+   "u": "https://jobs.workable.com/view/rUfkkuQhmBxhGQm2Ed1zde/remote-cancellations-%26-retentions-agent---(perm-role)-in-south-africa-at-webafrica",
+   "added": "2026-12-17"
+  },
+  {
+   "cat": "sales",
+   "t": "Appointment Setter",
+   "co": "VirtueStaff",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 40,
+   "chk": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
+   "u": "https://jobs.workable.com/view/9ho6uK49t9exMBJhg81Ldi/remote-appointment-setter-in-south-africa-at-virtuestaff",
+   "added": "2026-12-17"
   }
  ]
 }
