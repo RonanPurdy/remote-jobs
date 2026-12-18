@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-17",
+ "checked": "2026-12-18",
  "jobs": [
   {
    "cat": "sales",
@@ -393,17 +393,6 @@
    "comm": 1,
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
    "u": "https://apply.workable.com/huzzle/j/3C35A086B2/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "sales",
-   "t": "Sales Development Representative (SDR) - Marketing Industry",
-   "co": "Huzzle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 42,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/huzzle/j/16D55678C5/",
    "added": "2026-12-01"
   },
   {
@@ -2077,17 +2066,6 @@
    "added": "2026-11-24"
   },
   {
-   "cat": "pay",
-   "t": "Payroll & Bookkeeping Specialist | UK hours",
-   "co": "VirtuHire",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 73,
-   "why": "Payroll role, and you've run payroll for about 15 staff. Mentions Xero, payroll, Microsoft 365.",
-   "u": "https://apply.workable.com/virtuhire/j/9BCD655220/",
-   "added": "2026-11-24"
-  },
-  {
    "cat": "ops",
    "t": "SharePoint Administrator",
    "co": "Assist World",
@@ -2263,17 +2241,6 @@
    "m": 68,
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions monday.com, Microsoft 365, reconciliations.",
    "u": "https://apply.workable.com/huzzle/j/6E85169BB8/",
-   "added": "2026-11-24"
-  },
-  {
-   "cat": "ops",
-   "t": "Brand Operations Manager",
-   "co": "VirtuHire",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 68,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions monday.com, ClickUp, Notion.",
-   "u": "https://apply.workable.com/virtuhire/j/AE5D4B4B38/",
    "added": "2026-11-24"
   },
   {
@@ -2861,17 +2828,6 @@
   },
   {
    "cat": "sales",
-   "t": "Sales Representative",
-   "co": "Veta Virtual",
-   "h": "European hours",
-   "p": "See ad",
-   "m": 44,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
-   "u": "https://remoteOK.com/remote-jobs/remote-sales-representative-veta-virtual-1138440",
-   "added": "2026-12-04"
-  },
-  {
-   "cat": "sales",
    "t": "Meta Ads Specialist (Lead Generation & Growth)",
    "co": "Huzzle",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -3107,18 +3063,6 @@
    "added": "2026-12-10"
   },
   {
-   "cat": "ops",
-   "t": "Intake Specialist",
-   "co": "ReWorks Solutions",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 58,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/reworkssolutions/j/992D655759/",
-   "added": "2026-12-10"
-  },
-  {
    "cat": "sales",
    "t": "Email Marketing & Lead Generation Specialist (Part-Time)",
    "co": "CrewBloom",
@@ -3338,18 +3282,6 @@
    "added": "2026-12-17"
   },
   {
-   "cat": "ops",
-   "t": "Cancellations & Retentions Agent - (Perm Role)",
-   "co": "Webafrica",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 58,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
-   "u": "https://jobs.workable.com/view/rUfkkuQhmBxhGQm2Ed1zde/remote-cancellations-%26-retentions-agent---(perm-role)-in-south-africa-at-webafrica",
-   "added": "2026-12-17"
-  },
-  {
    "cat": "sales",
    "t": "Appointment Setter",
    "co": "VirtueStaff",
@@ -3360,6 +3292,76 @@
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
    "u": "https://jobs.workable.com/view/9ho6uK49t9exMBJhg81Ldi/remote-appointment-setter-in-south-africa-at-virtuestaff",
    "added": "2026-12-17"
+  },
+  {
+   "cat": "sales",
+   "t": "Account Executive - High Ticket Closer",
+   "co": "Huzzle",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 48,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/huzzle/j/998F6C4652/",
+   "added": "2026-12-18"
+  },
+  {
+   "cat": "sales",
+   "t": "Sales Development Representative - Education Industry",
+   "co": "Huzzle",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 42,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions diary and inbox work.",
+   "u": "https://apply.workable.com/huzzle/j/BE7BFD7C1E/",
+   "added": "2026-12-18"
+  },
+  {
+   "cat": "ops",
+   "t": "Intake Specialist",
+   "co": "ReWorks Solutions",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 58,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/reworkssolutions/j/70E49644CC/",
+   "added": "2026-12-18"
+  },
+  {
+   "cat": "sales",
+   "t": "Commercial Lead (Sales & Customer Success) - (Remote - South Africa)",
+   "co": "Pickle",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 40,
+   "chk": 1,
+   "comm": 1,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://jobs.workable.com/view/5dC3NyBbi3fgdrmwQTMXxB/commercial-lead-(sales-%26-customer-success)---(remote---south-africa)-in-durban-at-pickle",
+   "added": "2026-12-18"
+  },
+  {
+   "cat": "cs",
+   "t": "E-commerce Customer Support & Chargeback Specialist (US/Remote)",
+   "co": "Paired",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 52,
+   "chk": 1,
+   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
+   "u": "https://jobs.workable.com/view/jk2Jkq5AD6pPaZNyuVjNth/e-commerce-customer-support-%26-chargeback-specialist-(us%2Fremote)-in-south-africa-at-paired",
+   "added": "2026-12-18"
+  },
+  {
+   "cat": "sales",
+   "t": "SDR Manager International",
+   "co": "Tremendous",
+   "h": "European hours",
+   "p": "See ad",
+   "m": 40,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
+   "u": "https://jobicy.com/jobs/162794-sdr-manager-international",
+   "added": "2026-12-18"
   }
  ]
 }
