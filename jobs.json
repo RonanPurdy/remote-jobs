@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18",
+ "checked": "2026-12-19",
  "jobs": [
   {
    "cat": "sales",
@@ -549,17 +549,6 @@
    "m": 40,
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
    "u": "https://apply.workable.com/huzzle/j/90DFC59375/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "sales",
-   "t": "Senior Sales Development Representative (Specialist)",
-   "co": "Huzzle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 40,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
-   "u": "https://apply.workable.com/huzzle/j/906732C77B/",
    "added": "2026-12-01"
   },
   {
@@ -1375,18 +1364,6 @@
    "added": "2026-12-01"
   },
   {
-   "cat": "ops",
-   "t": "Patient Coordinator - U.S. Clinic Operations",
-   "co": "Assist World",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 62,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions monday.com, diary and inbox work.",
-   "u": "https://jobs.lever.co/assist-world/0c1b3b45-9762-4e70-8d86-e82ad1aa6713",
-   "added": "2026-12-01"
-  },
-  {
    "cat": "ea",
    "t": "Project Manager & Executive Assistant",
    "co": "Assist World",
@@ -2063,18 +2040,6 @@
    "m": 73,
    "why": "Payroll role, and you've run payroll for about 15 staff. Mentions Xero, Sage, payroll.",
    "u": "https://apply.workable.com/remote-recruitment/j/AF38A242BB/",
-   "added": "2026-11-24"
-  },
-  {
-   "cat": "ops",
-   "t": "SharePoint Administrator",
-   "co": "Assist World",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 72,
-   "noexp": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
-   "u": "https://jobs.lever.co/assist-world/29443e7f-5e43-4f45-bad7-5625c3011d12",
    "added": "2026-11-24"
   },
   {
@@ -3362,6 +3327,40 @@
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
    "u": "https://jobicy.com/jobs/162794-sdr-manager-international",
    "added": "2026-12-18"
+  },
+  {
+   "cat": "fin",
+   "t": "Nonprofit Bookkeeper",
+   "co": "ARVO",
+   "h": "SA hours",
+   "p": "See ad",
+   "m": 82,
+   "noexp": 1,
+   "why": "Bookkeeping and finance admin you already do daily. Mentions QuickBooks, Microsoft 365, reconciliations.",
+   "u": "https://jobs.workable.com/view/owLB4TTTfSg9dh9wV49chj/remote-nonprofit-bookkeeper-in-south-africa-at-arvo",
+   "added": "2026-12-19"
+  },
+  {
+   "cat": "ops",
+   "t": "Fundraising Specialist - Fully Remote | Upto $120/hr",
+   "co": "Mercor",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "$120/hr",
+   "m": 66,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Google Workspace.",
+   "u": "https://himalayas.app/companies/mercor/jobs/fundraising-specialist-fully-remote-upto-120-hr-1661791416?utm_source=api",
+   "added": "2026-12-19"
+  },
+  {
+   "cat": "ops",
+   "t": "Healthcare Operations Specialist - Fully Remote | Upto $120/hr",
+   "co": "Mercor",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "$120/hr",
+   "m": 66,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Google Workspace.",
+   "u": "https://himalayas.app/companies/mercor/jobs/healthcare-operations-specialist-fully-remote-upto-120-hr-5717683869?utm_source=api",
+   "added": "2026-12-19"
   }
  ]
 }
