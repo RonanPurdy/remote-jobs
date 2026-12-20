@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-19",
+ "checked": "2026-12-20",
  "jobs": [
   {
    "cat": "sales",
@@ -3349,7 +3349,8 @@
    "m": 66,
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Google Workspace.",
    "u": "https://himalayas.app/companies/mercor/jobs/fundraising-specialist-fully-remote-upto-120-hr-1661791416?utm_source=api",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "fails": 1
   },
   {
    "cat": "ops",
@@ -3360,7 +3361,8 @@
    "m": 66,
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Google Workspace.",
    "u": "https://himalayas.app/companies/mercor/jobs/healthcare-operations-specialist-fully-remote-upto-120-hr-5717683869?utm_source=api",
-   "added": "2026-12-19"
+   "added": "2026-12-19",
+   "fails": 1
   }
  ]
 }
