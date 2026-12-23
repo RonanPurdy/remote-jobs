@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "jobs": [
   {
    "cat": "sales",
@@ -249,18 +249,6 @@
   },
   {
    "cat": "sales",
-   "t": "Business Development Representative - Investment Management Industry",
-   "co": "Huzzle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 44,
-   "comm": 1,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
-   "u": "https://apply.workable.com/huzzle/j/57C9C2BCD7/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "sales",
    "t": "Business Development Representative - Logistics (UK Market)",
    "co": "Huzzle",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -348,17 +336,6 @@
    "m": 42,
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
    "u": "https://apply.workable.com/huzzle/j/52153BA5D7/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "sales",
-   "t": "Meta Ads Manager (Lead Generation)",
-   "co": "Huzzle",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 40,
-   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more.",
-   "u": "https://apply.workable.com/huzzle/j/5040D20B63/",
    "added": "2026-12-01"
   },
   {
@@ -2296,17 +2273,6 @@
    "added": "2026-11-24"
   },
   {
-   "cat": "ops",
-   "t": "E-Commerce Operations Manager (Remote) | South Africa",
-   "co": "HireHawk",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 64,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions monday.com, Microsoft 365.",
-   "u": "https://apply.workable.com/hirehawk/j/018AA2B5C6/",
-   "added": "2026-11-24"
-  },
-  {
    "cat": "cs",
    "t": "IT Helpdesk Agent",
    "co": "Remote Recruitment (UK employer)",
@@ -3283,18 +3249,6 @@
    "added": "2026-12-18"
   },
   {
-   "cat": "cs",
-   "t": "E-commerce Customer Support & Chargeback Specialist (US/Remote)",
-   "co": "Paired",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 52,
-   "chk": 1,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
-   "u": "https://jobs.workable.com/view/jk2Jkq5AD6pPaZNyuVjNth/e-commerce-customer-support-%26-chargeback-specialist-(us%2Fremote)-in-south-africa-at-paired",
-   "added": "2026-12-18"
-  },
-  {
    "cat": "sales",
    "t": "SDR Manager International",
    "co": "Tremendous",
@@ -3343,17 +3297,6 @@
   },
   {
    "cat": "cs",
-   "t": "(Fluent English) Customer Support Consultant (Remote)",
-   "co": "SupportYourApp",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 64,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions monday.com, Microsoft 365.",
-   "u": "https://jobs.workable.com/view/3gT4NuuCmx7Xwnanmfcveo/(fluent-english)-customer-support-consultant-(remote)-in-cape-town-at-supportyourapp",
-   "added": "2026-12-22"
-  },
-  {
-   "cat": "cs",
    "t": "(Native Dutch & English B2) Customer Support Specialist, short-term (remote)",
    "co": "SupportYourApp",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -3373,6 +3316,30 @@
    "why": "Client-facing support work that uses your client coordination experience. Mentions monday.com, Microsoft 365.",
    "u": "https://jobs.workable.com/view/mqHx1aPFWynHoBukqz5tUw/(native-dutch-%26-english-c1)-customer-support-specialist-(remote)-in-cape-town-at-supportyourapp",
    "added": "2026-12-22"
+  },
+  {
+   "cat": "sales",
+   "t": "Sales Development Representative - Insurance Sevices",
+   "co": "Huzzle",
+   "h": "UK hours (~11:00–19:30 SAST)",
+   "p": "See ad",
+   "m": 48,
+   "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/huzzle/j/EC4B793BCD/",
+   "added": "2026-12-23"
+  },
+  {
+   "cat": "cs",
+   "t": "(Fluent English) Customer Support Consultant, SaaS (Remote)",
+   "co": "SupportYourApp",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 52,
+   "study": 1,
+   "chk": 1,
+   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
+   "u": "https://jobs.workable.com/view/i7ra6QsJExxmyyRdVNkDVz/(fluent-english)-customer-support-consultant%2C-saas-(remote)-in-johannesburg-at-supportyourapp",
+   "added": "2026-12-23"
   }
  ]
 }
