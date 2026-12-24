@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "jobs": [
   {
    "cat": "sales",
@@ -1022,18 +1022,6 @@
    "added": "2026-12-01"
   },
   {
-   "cat": "ops",
-   "t": "Administrative Assistant",
-   "co": "Pavago",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 58,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions diary and inbox work.",
-   "u": "https://apply.workable.com/pavago/j/18F66F65CC/",
-   "added": "2026-12-01"
-  },
-  {
    "cat": "cs",
    "t": "Customer Success & Client Retention Expert",
    "co": "Pavago",
@@ -1189,18 +1177,6 @@
    "noexp": 1,
    "why": "Admin and operations coordination you've done remotely for 3+ years.",
    "u": "https://apply.workable.com/reworkssolutions/j/D5B93416B3/",
-   "added": "2026-12-01"
-  },
-  {
-   "cat": "ops",
-   "t": "Real Estate Acquisitions & Entitlements Coordinator",
-   "co": "ReWorks Solutions",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 58,
-   "chk": 1,
-   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
-   "u": "https://apply.workable.com/reworkssolutions/j/1DC082EE10/",
    "added": "2026-12-01"
   },
   {
@@ -3340,6 +3316,18 @@
    "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
    "u": "https://jobs.workable.com/view/i7ra6QsJExxmyyRdVNkDVz/(fluent-english)-customer-support-consultant%2C-saas-(remote)-in-johannesburg-at-supportyourapp",
    "added": "2026-12-23"
+  },
+  {
+   "cat": "ops",
+   "t": "Administrative Assistant",
+   "co": "Pavago",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 58,
+   "chk": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions diary and inbox work.",
+   "u": "https://apply.workable.com/pavago/j/401A59649D/",
+   "added": "2026-12-24"
   }
  ]
 }
