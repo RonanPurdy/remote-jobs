@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "jobs": [
   {
    "cat": "sales",
@@ -3293,19 +3293,6 @@
    "added": "2026-12-23"
   },
   {
-   "cat": "cs",
-   "t": "(Fluent English) Customer Support Consultant, SaaS (Remote)",
-   "co": "SupportYourApp",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 52,
-   "study": 1,
-   "chk": 1,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
-   "u": "https://jobs.workable.com/view/i7ra6QsJExxmyyRdVNkDVz/(fluent-english)-customer-support-consultant%2C-saas-(remote)-in-johannesburg-at-supportyourapp",
-   "added": "2026-12-23"
-  },
-  {
    "cat": "ops",
    "t": "Administrative Assistant",
    "co": "Pavago",
@@ -3327,7 +3314,7 @@
    "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
    "u": "https://himalayas.app/companies/mercor/jobs/actuarial-analyst-fully-remote-upto-80-hr?utm_source=api",
    "added": "2026-12-25",
-   "fails": 1
+   "fails": 2
   }
  ]
 }
