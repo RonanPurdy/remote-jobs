@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "jobs": [
   {
    "cat": "sales",
@@ -3249,18 +3249,6 @@
   },
   {
    "cat": "cs",
-   "t": "(Fluent German & English) Customer Support Consultant (remote)",
-   "co": "SupportYourApp",
-   "h": "Check ad",
-   "p": "See ad",
-   "m": 56,
-   "chk": 1,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions monday.com, Microsoft 365.",
-   "u": "https://jobs.workable.com/view/bxdjb3VTfW3CHjEKwmtGG8/(fluent-german-%26-english)-customer-support-consultant-(remote)-in-cape-town-at-supportyourapp",
-   "added": "2026-12-21"
-  },
-  {
-   "cat": "cs",
    "t": "(Native Dutch & English B2) Customer Support Specialist, short-term (remote)",
    "co": "SupportYourApp",
    "h": "UK hours (~11:00–19:30 SAST)",
@@ -3268,17 +3256,6 @@
    "m": 64,
    "why": "Client-facing support work that uses your client coordination experience. Mentions monday.com, Microsoft 365.",
    "u": "https://jobs.workable.com/view/joDXuktfPEQKBkCue3FkJi/(native-dutch-%26-english-b2)-customer-support-specialist%2C-short-term-(remote)-in-johannesburg-at-supportyourapp",
-   "added": "2026-12-22"
-  },
-  {
-   "cat": "cs",
-   "t": "(Native Dutch & English C1) Customer Support Specialist (Remote)",
-   "co": "SupportYourApp",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 64,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions monday.com, Microsoft 365.",
-   "u": "https://jobs.workable.com/view/mqHx1aPFWynHoBukqz5tUw/(native-dutch-%26-english-c1)-customer-support-specialist-(remote)-in-cape-town-at-supportyourapp",
    "added": "2026-12-22"
   },
   {
@@ -3316,17 +3293,6 @@
    "added": "2026-12-29"
   },
   {
-   "cat": "cs",
-   "t": "(Fluent English) Technical Customer Support Consultant (remote, global)",
-   "co": "SupportYourApp",
-   "h": "UK hours (~11:00–19:30 SAST)",
-   "p": "See ad",
-   "m": 64,
-   "why": "Client-facing support work that uses your client coordination experience. Mentions monday.com, Microsoft 365.",
-   "u": "https://jobs.workable.com/view/xcsAReuRmXibK4mAF7BRLe/(fluent-english)-technical-customer-support-consultant-(remote%2C-global)-in-johannesburg-at-supportyourapp",
-   "added": "2026-12-29"
-  },
-  {
    "cat": "sales",
    "t": "Technical Account Manager",
    "co": "HackerOne",
@@ -3336,6 +3302,44 @@
    "why": "Sales and appointment setting. Your client coordination helps, and there's room to earn more. Mentions Microsoft 365, diary and inbox work.",
    "u": "https://jobicy.com/jobs/172993-technical-account-manager",
    "added": "2026-12-29"
+  },
+  {
+   "cat": "cs",
+   "t": "Customer Success Manager",
+   "co": "Pavago",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 42,
+   "chk": 1,
+   "why": "Client-facing support work that uses your client coordination experience.",
+   "u": "https://apply.workable.com/pavago/j/F7C341B1B5/",
+   "added": "2026-12-30"
+  },
+  {
+   "cat": "ops",
+   "t": "Medical Scheduler",
+   "co": "ReWorks Solutions",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 64,
+   "chk": 1,
+   "noexp": 1,
+   "why": "Admin and operations coordination you've done remotely for 3+ years. Mentions Microsoft 365.",
+   "u": "https://apply.workable.com/reworkssolutions/j/BA27268DE8/",
+   "added": "2026-12-30"
+  },
+  {
+   "cat": "cs",
+   "t": "(Fluent English) Customer Support Consultant, SaaS (Remote)",
+   "co": "SupportYourApp",
+   "h": "Check ad",
+   "p": "See ad",
+   "m": 52,
+   "study": 1,
+   "chk": 1,
+   "why": "Client-facing support work that uses your client coordination experience. Mentions Microsoft 365.",
+   "u": "https://jobs.workable.com/view/i7ra6QsJExxmyyRdVNkDVz/(fluent-english)-customer-support-consultant%2C-saas-(remote)-in-johannesburg-at-supportyourapp",
+   "added": "2026-12-30"
   }
  ]
 }
